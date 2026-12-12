@@ -6,10 +6,10 @@
    "branch": "lineage-20"
  },
  {
-   "repository": "LineageOS/android_hardware_xiaomi",
+   "repository": "ArrowOS-Devices/android_hardware_xiaomi",
    "target_path": "hardware/xiaomi",
    "remote": "github",
-   "branch": "lineage-20"
+   "branch": "arrow-13.1"
  },
  {
    "repository": "aosp-onclite/android_kernel_xiaomi_onclite",
