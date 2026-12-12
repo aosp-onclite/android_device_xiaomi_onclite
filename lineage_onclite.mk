@@ -14,6 +14,7 @@ $(call inherit-product, device/xiaomi/onclite/device.mk)
 
 # Inherit some common Evolution X stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+include vendor/lineage-priv/keys/keys.mk
 WITH_GMS := false
 TARGET_INCLUDE_ACCORD := false
 
