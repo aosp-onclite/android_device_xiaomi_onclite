@@ -16,6 +16,7 @@ $(call inherit-product, device/xiaomi/onclite/device.mk)
 TARGET_BOOT_ANIMATION_RES := 720
 TARGET_INCLUDE_PIXEL_CHARGER := true
 TARGET_FACE_UNLOCK_SUPPORTED := true
+TARGET_USE_DOLBY := true
 DEVICE_MAINTAINER := YUREI
 DEVICE_MAINTAINER_LINK := https://t.me/yureixen
 
@@ -25,7 +26,7 @@ $(call inherit-product, vendor/arrow/config/common.mk)
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := arrow_onclite
 PRODUCT_DEVICE := onclite
-PRODUCT_BRAND := Xiaomi
+PRODUCT_BRAND := xiaomi
 PRODUCT_MODEL := Redmi 7
 PRODUCT_MANUFACTURER := Xiaomi
 
