@@ -22,6 +22,7 @@ DEVICE_MAINTAINER_LINK := https://t.me/yureixen
 
 # Inherit some common ArrowOS stuff.
 $(call inherit-product, vendor/arrow/config/common.mk)
+include vendor/lineage-priv/keys/keys.mk
 
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := arrow_onclite
