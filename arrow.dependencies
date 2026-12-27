@@ -12,6 +12,12 @@
    "branch": "arrow-13.1"
  },
  {
+   "repository": "ArrowOS-Devices/android_packages_apps_GCamGOPrebuilt",
+   "target_path": "packages/apps/GCamGOPrebuilt",
+   "remote": "github",
+   "branch": "arrow-13.1"
+ },
+ {
    "repository": "aosp-onclite/android_kernel_xiaomi_onclite",
    "target_path": "kernel/xiaomi/onclite",
    "remote": "github",
