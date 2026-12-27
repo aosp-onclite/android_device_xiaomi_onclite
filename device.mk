@@ -126,6 +126,10 @@ PRODUCT_PACKAGES += \
     libstdc++.vendor \
     vendor.qti.hardware.camera.device@1.0
 
+# GCam Go
+PRODUCT_PACKAGES += \
+    GCamGOPrebuilt-V2
+
 # Dalvik
 PRODUCT_PROPERTY_OVERRIDES += \
     dalvik.vm.heapminfree=4m \
