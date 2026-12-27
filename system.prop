@@ -6,6 +6,9 @@ ro.ext.battery=4000
 ro.ext.camera.front=8
 ro.ext.camera.rear=12
 
+# Enable Blur
+ro.surface_flinger.supports_background_blur=1
+
 # Audio
 af.fast_track_multiplier=1
 audio.deep_buffer.media=true
